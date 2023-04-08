@@ -1,6 +1,7 @@
 ## Auto Debug AI
-- [replit](https://replit.com/)
-- [copilot](https://github.com/features/copilot)
+- [replit google](https://replit.com/)
+- [copilot MS](https://github.com/features/copilot)
+- [control-flag intel](https://github.com/IntelLabs/control-flag)
 ## GPT
 - [chat GPT](https://chat.openai.com/chat)
    + chrome extensions : AIPRM for ChatGPT
