@@ -1,0 +1,1 @@
+- [youtube - 언어모델(한국인공지능아카데미)](https://youtube.com/playlist?list=PLhZpGghaa_0QhRZBk6ALlTDM5MlM66Hqj)
