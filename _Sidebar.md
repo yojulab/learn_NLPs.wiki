@@ -1,4 +1,4 @@
-## Auto Debug AI
+## Auto Debug AI : [news ciokorea](https://www.ciokorea.com/news/200444)
 - [replit google](https://replit.com/)
 - [copilot MS](https://github.com/features/copilot)
 - [control-flag intel](https://github.com/IntelLabs/control-flag)
