@@ -1,3 +1,5 @@
+## GPU
+- [cloud GPU](https://cloud.vast.ai/create/)
 ## Auto Debug AI : [news ciokorea](https://www.ciokorea.com/news/200444)
 - [replit google](https://replit.com/)
 - [copilot MS](https://github.com/features/copilot)
@@ -6,3 +8,4 @@
 - [chat GPT](https://chat.openai.com/chat)
    + chrome extensions : AIPRM for ChatGPT
 - [stanford_alpaca](https://github.com/tatsu-lab/stanford_alpaca)
+- [gpt4all](https://github.com/nomic-ai/gpt4all)
