@@ -5,3 +5,4 @@
 ## GPT
 - [chat GPT](https://chat.openai.com/chat)
    + chrome extensions : AIPRM for ChatGPT
+- [stanford_alpaca](https://github.com/tatsu-lab/stanford_alpaca)
