@@ -9,3 +9,4 @@
    + chrome extensions : AIPRM for ChatGPT
 - [stanford_alpaca](https://github.com/tatsu-lab/stanford_alpaca)
 - [gpt4all](https://github.com/nomic-ai/gpt4all)
+- [auto gpt](https://lablab.ai/tech/autogpt)
