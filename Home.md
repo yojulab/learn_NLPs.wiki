@@ -7,4 +7,4 @@ Welcome to the learn_NaturalLanguageProcessing wiki!
 - 라쇼몽 효과 : 하나의 사건을 두고 서로 다른 입장에서 해석해 본질을 다르게 인식하는 현상
 - 사일로 효과 : 조직 내 부서들이 다른 부서와는 교류하지 않고 자기 부서만의 이익만을 추구하는 현상
 
-![From%20Transformer%20To%20ChatGPT](https://github.com/yojulab/learn_NaturalLanguageProcessing/blob/main/datas/images/From%20Transformer%20To%20ChatGPT.png)
+![[From%20Transformer%20To%20ChatGPT](https://www.youtube.com/watch?v=vziygFrRlZ4&list=PLhZpGghaa_0QhRZBk6ALlTDM5MlM66Hqj&index=1&t=38s)](https://github.com/yojulab/learn_NaturalLanguageProcessing/blob/main/datas/images/From%20Transformer%20To%20ChatGPT.png)
