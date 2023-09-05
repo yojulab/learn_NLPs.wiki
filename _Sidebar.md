@@ -1,10 +1,12 @@
-## GPU
+### python refer 
+- [konlpy](https://konlpy.org/ko/stable/)
+### GPU
 - [cloud GPU](https://cloud.vast.ai/create/)
-## Auto Debug AI : [news ciokorea](https://www.ciokorea.com/news/200444)
+### Auto Debug AI : [news ciokorea](https://www.ciokorea.com/news/200444)
 - [replit google](https://replit.com/)
 - [copilot MS](https://github.com/features/copilot)
 - [control-flag intel](https://github.com/IntelLabs/control-flag)
-## GPT
+### GPT
 - [chat GPT](https://chat.openai.com/chat)
    + chrome extensions : AIPRM for ChatGPT
 - [stanford_alpaca](https://github.com/tatsu-lab/stanford_alpaca)
