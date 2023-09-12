@@ -1,3 +1,6 @@
+### word playground
+word2vec : https://projector.tensorflow.org/
+
 ### python refer 
 - [konlpy](https://konlpy.org/ko/stable/)
 ### GPU
