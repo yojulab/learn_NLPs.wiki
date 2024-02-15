@@ -3,6 +3,8 @@ word2vec : https://projector.tensorflow.org/
 
 ### python refer 
 - [konlpy](https://konlpy.org/ko/stable/)
+- [한글 형태소 분석 예제](https://www.kaggle.com/code/favorcat/nsmc-day4-4)
+
 ### GPU
 - [cloud GPU](https://cloud.vast.ai/create/)
 ### Auto Debug AI : [news ciokorea](https://www.ciokorea.com/news/200444)
