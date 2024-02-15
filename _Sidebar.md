@@ -1,5 +1,6 @@
 ### word playground
-word2vec : https://projector.tensorflow.org/
+- word2vec : https://projector.tensorflow.org/
+- tokenizer : https://platform.openai.com/tokenizer
 
 ### python refer 
 - [konlpy](https://konlpy.org/ko/stable/)
