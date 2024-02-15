@@ -1,5 +1,3 @@
-Welcome to the learn_NaturalLanguageProcessing wiki!
-### [youtube - 모두 같은 AI언어모델 사용한다면 인류 후퇴할 수도 (뇌과학자 장동선)](https://youtu.be/-x2X3yZyarA)
 - 뇌 인식 : Sensory Neurons(감각 뉴런), Motor Neurons(운동 뉴런) 등
 - 루트비히 비트겐슈타인의 <논리, 철학, 논고> : 내 언어의 한계가 내 세계의 한계를 의미
 - Neural Coupling 현상
