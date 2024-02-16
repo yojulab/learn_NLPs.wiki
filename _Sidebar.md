@@ -2,7 +2,8 @@
 - word2vec : https://projector.tensorflow.org/
 - tokenizer : https://platform.openai.com/tokenizer
 
-### python refer 
+### python refer
+- regexp : https://www.w3schools.com/python/python_regex.asp 
 - [konlpy](https://konlpy.org/ko/stable/)
 - [한글 형태소 분석 예제](https://www.kaggle.com/code/favorcat/nsmc-day4-4)
 
