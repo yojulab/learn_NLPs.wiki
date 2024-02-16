@@ -1,6 +1,7 @@
 ### word playground
 - word2vec : https://projector.tensorflow.org/
 - tokenizer : https://platform.openai.com/tokenizer
+- https://regexr.com/
 
 ### python refer
 - regexp : https://www.w3schools.com/python/python_regex.asp 
