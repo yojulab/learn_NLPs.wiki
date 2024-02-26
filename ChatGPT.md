@@ -1,4 +1,5 @@
-[yotue - 😎ChatGPT는 어떻게 학습할까요_ChatGPT 대화형 언어모델 소개 (feat, 챗봇)](https://youtu.be/vziygFrRlZ4)
+- **[Stock Market Sentiment Prediction with OpenAI and Python - uri](https://levelup.gitconnected.com/stock-market-sentiment-prediction-with-openai-and-python-ea2e2261fcbf)**
+- [yotue - 😎ChatGPT는 어떻게 학습할까요_ChatGPT 대화형 언어모델 소개 (feat, 챗봇)](https://youtu.be/vziygFrRlZ4)
 ![😎ChatGPT는 어떻게 학습할까요_ChatGPT 대화형 언어모델 소개 (feat, 챗봇)😎](https://github.com/yojulab/learn_NaturalLanguageProcessing/blob/main/datas/images/GPT%20Progression.png)
 . 딥러닝 언어 생성 모델
 - from GPT3.5 (https://openai.com/research/instruction-following)
