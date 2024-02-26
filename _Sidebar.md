@@ -20,3 +20,7 @@
 - [stanford_alpaca](https://github.com/tatsu-lab/stanford_alpaca)
 - [gpt4all](https://github.com/nomic-ai/gpt4all)
 - auto gpt : [url](https://lablab.ai/tech/autogpt), [youtube](https://youtu.be/qsjXpyvuqI8), [resource git](https://github.com/Significant-Gravitas/Auto-GPT)
+
+### useful things
+- https://www.chatpdf.com/
+- https://www.chatdoc.com/
