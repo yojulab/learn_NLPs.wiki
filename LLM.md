@@ -1,6 +1,15 @@
 - [youtube - 언어모델(한국인공지능아카데미)](https://youtube.com/playlist?list=PLhZpGghaa_0QhRZBk6ALlTDM5MlM66Hqj)
 - [youtube - 😎경량화! 노트북에 구축하는 대규모 언어모델 GPT4All😎](https://youtu.be/HewtI35-lp8)
 
+## LLM 시대에 필요한 능력
+- 프롬프트 엔지니어링
+- 데이터 엔지니어링
+
+## 필요 정책
+- LLM API 비용 지원
+- 데이터 구매 비용 지원
+- AI 직원 채용 장려 정책
+- 정부 데이터 제공
 ## 자동 디버깅 AI
 - [bing - 자동 디버깅 AI](https://www.bing.com/search?q=%EC%9E%90%EB%8F%99+%EB%94%94%EB%B2%84%EA%B9%85+AI&qs=n&form=QBRE&sp=-1&lq=0&pq=%EC%9E%90%EB%8F%99+%EB%94%94%EB%B2%84%EA%B9%85+ai&sc=7-9&sk=&cvid=8B1496D7B2B8410B9D84A76F9327DCF0&ghsh=0&ghacc=0&ghpl=)
 
