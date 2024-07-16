@@ -1,3 +1,11 @@
+### GPT
+- [Nvidia NIM](https://build.nvidia.com/explore/discover)
+- [chat GPT](https://chat.openai.com/chat)
+   + chrome extensions : AIPRM for ChatGPT
+- [stanford_alpaca](https://github.com/tatsu-lab/stanford_alpaca)
+- [gpt4all](https://github.com/nomic-ai/gpt4all)
+- auto gpt : [url](https://lablab.ai/tech/autogpt), [youtube](https://youtu.be/qsjXpyvuqI8), [resource git](https://github.com/Significant-Gravitas/Auto-GPT)
+
 ### word playground
 - word2vec : https://projector.tensorflow.org/
 - tokenizer : https://platform.openai.com/tokenizer
@@ -14,12 +22,6 @@
 - [replit google](https://replit.com/)
 - [copilot MS](https://github.com/features/copilot)
 - [control-flag intel](https://github.com/IntelLabs/control-flag)
-### GPT
-- [chat GPT](https://chat.openai.com/chat)
-   + chrome extensions : AIPRM for ChatGPT
-- [stanford_alpaca](https://github.com/tatsu-lab/stanford_alpaca)
-- [gpt4all](https://github.com/nomic-ai/gpt4all)
-- auto gpt : [url](https://lablab.ai/tech/autogpt), [youtube](https://youtu.be/qsjXpyvuqI8), [resource git](https://github.com/Significant-Gravitas/Auto-GPT)
 
 ### useful things
 - https://www.chatpdf.com/
