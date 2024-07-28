@@ -3,4 +3,5 @@
 - [‘보조인가 대체인가?’ 마케팅, 이커머스, 미디어의 생성AI 서비스 사례들](https://youtu.be/ZEzN0oQuEWA)
 
 ### refer 
+- [구글 클라우드 Generative AI Studio의 소개 및 챗봇 구성 데모ㅣ 실전! 구글 클라우드(GCP) 가이드 - Data & AI 편 12.](https://youtu.be/p3LYtKG67-s?si=5VvNuIksREBhCwMY)
 - [Learn to Code using AI - ChatGPT Programming Tutorial (Full Course)](https://youtu.be/dJhlMn2otxA?si=-An7FBxSCim7c9-u)
