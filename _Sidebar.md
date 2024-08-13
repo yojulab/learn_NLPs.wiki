@@ -7,6 +7,7 @@
 - auto gpt : [url](https://lablab.ai/tech/autogpt), [youtube](https://youtu.be/qsjXpyvuqI8), [resource git](https://github.com/Significant-Gravitas/Auto-GPT)
 
 ### word playground
+- https://console.upstage.ai/playground
 - word2vec : https://projector.tensorflow.org/
 - tokenizer : https://platform.openai.com/tokenizer
 - https://regexr.com/
