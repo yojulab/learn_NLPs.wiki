@@ -2,6 +2,7 @@
 - [LMSYS Chatbot Arena Leaderboard](https://chat.lmsys.org/)
 - [MLperf](https://mlcommons.org/benchmarks/training/)
 ### GPT
+- https://vram.asmirnov.xyz/
 - [Nvidia NIM](https://build.nvidia.com/explore/discover)
 - [chat GPT](https://chat.openai.com/chat)
    + chrome extensions : AIPRM for ChatGPT
