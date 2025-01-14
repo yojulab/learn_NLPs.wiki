@@ -1,1 +1,0 @@
-- [youtube-Auto GPT 설치](https://youtu.be/z1aPJ-aw3d0)
