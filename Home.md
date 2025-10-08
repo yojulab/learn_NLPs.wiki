@@ -1,3 +1,6 @@
+- refer : [Exploring the Landscape of Large Language Models](https://dnacap.fund/insights/exploring-the-landscape-of-large-language-models)
+![Timeline of Existing Large Language Models](https://mindeal.ai/resource/common/images/95ce9ee932245ecb80b4e1525d84693c.png)
+
 - 뇌 인식 : Sensory Neurons(감각 뉴런), Motor Neurons(운동 뉴런) 등
 - 루트비히 비트겐슈타인의 <논리, 철학, 논고> : 내 언어의 한계가 내 세계의 한계를 의미
 - Neural Coupling 현상
@@ -13,6 +16,4 @@
 애플리케이션 | 파운데이션 모델을 주로 사용하는 B2B 또는 B2C 제품 또는 특정 사용 사례에 대한 미세 튜닝 케이스 (예시 : ChatGPT, Wrin, Qanda)
 컨설팅 서비스 | 활용 방법에 대한 전문 지식을 중심으로 한 서비스 (예시 : 훈련, 피드백 및 강화 학습)
 
-
-![](https://github.com/yojulab/learn_NaturalLanguageProcessing/blob/main/datas/images/Summary.png)
-![[From%20Transformer%20To%20ChatGPT](https://www.youtube.com/watch?v=vziygFrRlZ4&list=PLhZpGghaa_0QhRZBk6ALlTDM5MlM66Hqj&index=1&t=38s)](https://github.com/yojulab/learn_NaturalLanguageProcessing/blob/main/datas/images/From%20Transformer%20To%20ChatGPT.png)
+![The Evolution of Large Language Models](https://mindeal.ai/resource/common/images/73bd90c66dbe7b59cab4e82fcf777ff0.png)
