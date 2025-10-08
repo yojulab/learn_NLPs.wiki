@@ -15,5 +15,3 @@
 모델 허브 & LLMOpS | 파운데이션 모델을 큐레이션, 호스팅, 파인 튜닝 또는 관리하는 도구
 애플리케이션 | 파운데이션 모델을 주로 사용하는 B2B 또는 B2C 제품 또는 특정 사용 사례에 대한 미세 튜닝 케이스 (예시 : ChatGPT, Wrin, Qanda)
 컨설팅 서비스 | 활용 방법에 대한 전문 지식을 중심으로 한 서비스 (예시 : 훈련, 피드백 및 강화 학습)
-
-![The Evolution of Large Language Models](https://mindeal.ai/resource/common/images/73bd90c66dbe7b59cab4e82fcf777ff0.png)
