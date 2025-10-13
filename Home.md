@@ -1,3 +1,5 @@
+- [AI 발전사: 혁신과 영화로 보는 인공지능 여정](https://rvzwthmw.gensparkspace.com/)
+
 - refer : [Exploring the Landscape of Large Language Models](https://dnacap.fund/insights/exploring-the-landscape-of-large-language-models)
 ![Timeline of Existing Large Language Models](https://mindeal.ai/resource/common/images/95ce9ee932245ecb80b4e1525d84693c.png)
 
