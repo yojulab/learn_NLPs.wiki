@@ -13,7 +13,7 @@
 ### LLM 주요 업무
 클라우드 플랫폼 | 컴퓨터 하드웨어에 대한 엑세스를 제공하는 플랫폼 (예시 : AWS, Azure, GCP)
 -- | --
-파운데이션 모델 | 생성형 Al 애플리케이션을 구축할 수 있는 핵심 모델(OHA\| : GPT 4.0, Llama 3, Claude 3, Gemini 2.0)
-모델 허브 & LLMOpS | 파운데이션 모델을 큐레이션, 호스팅, 파인 튜닝 또는 관리하는 도구
-애플리케이션 | 파운데이션 모델을 주로 사용하는 B2B 또는 B2C 제품 또는 특정 사용 사례에 대한 미세 튜닝 케이스 (예시 : ChatGPT, Wrin, Qanda)
+[파운데이션 모델](https://wbwfqbcg.gensparkspace.com/) | 생성형 Al 애플리케이션을 구축할 수 있는 핵심 모델(OHA\| : GPT 4.0, Llama 3, Claude 3, Gemini 2.0)
+[모델 허브 & LLMOpS](https://rpaumvha.gensparkspace.com/) | 파운데이션 모델을 큐레이션, 호스팅, 파인 튜닝 또는 관리하는 도구
+[애플리케이션](https://jvrutqmg.gensparkspace.com/) | 파운데이션 모델을 주로 사용하는 B2B 또는 B2C 제품 또는 특정 사용 사례에 대한 미세 튜닝 케이스 (예시 : ChatGPT, Wrin, Qanda)
 컨설팅 서비스 | 활용 방법에 대한 전문 지식을 중심으로 한 서비스 (예시 : 훈련, 피드백 및 강화 학습)
